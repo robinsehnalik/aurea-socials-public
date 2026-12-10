@@ -1,7 +1,7 @@
 # aurea-socials.com (Aurea Socials) — Architectural Case Study
 
 > **Notice on Proprietary Code & NDA Compliance:**  
-> This website was designed and built as a commercial deliverable for a paying client.  
+> This website was rebuilt and delivered as a commercial engagement for a paying client.  
 > To protect client intellectual property, copyrighted assets, and proprietary brand designs,  
 > the production source repository remains private. This repository serves as an objective  
 > architectural breakdown, i18n routing review, and sanitized code showcase.
@@ -66,5 +66,8 @@ To demonstrate authentic engineering patterns from the production codebase witho
 
 ## Inquiries & Author
 
-Designed & developed by **Robin Sehnalík**.  
+Rebuilt & developed by **Robin Sehnalík**.  
 For frontend contract availability or portfolio inquiries: [https://sehnalik.com](https://sehnalik.com).
+
+> **Note on Authorship & Origin:**  
+> This website was created as a faithful recreation of the agency's previously publicly accessible website. The agency owner for whom the original site had been built lost access to its source code and had no way to recover it; this codebase was therefore independently reconstructed from scratch as a clean-room replica of the public-facing site so the owner could regain full ownership and control over her web presence.
